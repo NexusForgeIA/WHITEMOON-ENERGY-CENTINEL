@@ -1,4 +1,4 @@
-58 instantáneas · de 2026-11-06T12:02:20Z a 2026-11-29T01:24:40Z
+59 instantáneas · de 2026-11-06T12:02:20Z a 2026-11-30T08:43:38Z
 
 CORRECCIONES (primera publicación → última; sin lecturas del día a medias):
   2026-11-02  co2_factor                    0.2 →          0.1  (-23.1 %)  visto por 1ª vez 2026-11-06T12:02:20Z
@@ -161,7 +161,7 @@ CORRECCIONES (primera publicación → última; sin lecturas del día a medias):
   2026-11-20  Solar térmica             2,531.8 →      2,090.8  (-17.4 %)  visto por 1ª vez 2026-11-21T01:36:16Z
   2026-11-20  co2_factor                    0.1 →          0.1  (+46.5 %)  visto por 1ª vez 2026-11-21T01:36:16Z
   2026-11-20  co2_t                    48,795.0 →     54,446.5  (+11.6 %)  visto por 1ª vez 2026-11-21T01:36:16Z
-  2026-11-21  co2_factor                    0.1 →          0.1  (+32.2 %)  visto por 1ª vez 2026-11-22T07:06:25Z
+  2026-11-21  co2_factor                    0.1 →          0.1  (+86.4 %)  visto por 1ª vez 2026-11-22T07:06:25Z
   2026-11-22  Carbón                     -110.6 →       -108.8  (+1.6 %)  visto por 1ª vez 2026-11-23T00:57:54Z
   2026-11-22  Ciclo combinado          68,318.1 →     76,486.7  (+12.0 %)  visto por 1ª vez 2026-11-23T00:57:54Z
   2026-11-22  Cogeneración             23,422.7 →     23,779.7  (+1.5 %)  visto por 1ª vez 2026-11-23T00:57:54Z
@@ -173,7 +173,7 @@ CORRECCIONES (primera publicación → última; sin lecturas del día a medias):
   2026-11-22  Residuos no renovables      2,141.8 →      2,036.8  (-4.9 %)  visto por 1ª vez 2026-11-23T00:57:54Z
   2026-11-22  Solar fotovoltaica      117,213.2 →    105,042.0  (-10.4 %)  visto por 1ª vez 2026-11-23T00:57:54Z
   2026-11-22  Solar térmica             5,092.0 →      5,256.9  (+3.2 %)  visto por 1ª vez 2026-11-23T00:57:54Z
-  2026-11-22  co2_factor                    0.1 →          0.1  (+84.3 %)  visto por 1ª vez 2026-11-23T00:57:54Z
+  2026-11-22  co2_factor                    0.1 →          0.1  (+37.3 %)  visto por 1ª vez 2026-11-23T00:57:54Z
   2026-11-22  co2_t                    37,722.6 →     40,848.8  (+8.3 %)  visto por 1ª vez 2026-11-23T00:57:54Z
   2026-11-23  Carbón                    2,547.2 →      1,886.0  (-26.0 %)  visto por 1ª vez 2026-11-24T02:57:26Z
   2026-11-23  Ciclo combinado         122,033.4 →    141,559.5  (+16.0 %)  visto por 1ª vez 2026-11-24T02:57:26Z
@@ -186,7 +186,7 @@ CORRECCIONES (primera publicación → última; sin lecturas del día a medias):
   2026-11-23  Residuos no renovables      2,065.1 →      1,698.7  (-17.7 %)  visto por 1ª vez 2026-11-24T02:57:26Z
   2026-11-23  Solar fotovoltaica      146,756.9 →    141,899.6  (-3.3 %)  visto por 1ª vez 2026-11-24T02:57:26Z
   2026-11-23  Solar térmica             5,787.2 →      5,811.9  (+0.4 %)  visto por 1ª vez 2026-11-24T02:57:26Z
-  2026-11-23  co2_factor                    0.1 →          0.0  (-26.3 %)  visto por 1ª vez 2026-11-24T02:57:26Z
+  2026-11-23  co2_factor                    0.1 →          0.1  (+66.7 %)  visto por 1ª vez 2026-11-24T02:57:26Z
   2026-11-23  co2_t                    65,768.2 →     72,254.4  (+9.9 %)  visto por 1ª vez 2026-11-24T02:57:26Z
   2026-11-24  Carbón                    5,533.3 →      5,779.6  (+4.5 %)  visto por 1ª vez 2026-11-25T00:53:41Z
   2026-11-24  Ciclo combinado         107,135.2 →    126,903.2  (+18.5 %)  visto por 1ª vez 2026-11-25T00:53:41Z
@@ -217,11 +217,10 @@ CORRECCIONES (primera publicación → última; sin lecturas del día a medias):
   2026-11-25  co2_t                    42,832.2 →     51,311.6  (+19.8 %)  visto por 1ª vez 2026-11-26T00:31:41Z
 
 FACTOR DE CO2 (g/kWh publicado por REE vs emisiones ÷ generación):
-  2026-11-19  REE 92 g/kWh · correcto 38 g/kWh
   2026-11-20  REE 104 g/kWh · correcto 78 g/kWh
-  2026-11-21  REE 78 g/kWh · correcto 59 g/kWh
-  2026-11-22  REE 94 g/kWh · correcto 56 g/kWh
-  2026-11-23  REE 42 g/kWh · correcto 100 g/kWh
+  2026-11-21  REE 110 g/kWh · correcto 59 g/kWh
+  2026-11-22  REE 70 g/kWh · correcto 56 g/kWh
+  2026-11-23  REE 95 g/kWh · correcto 100 g/kWh
   2026-11-24  REE 71 g/kWh · correcto 94 g/kWh
   2026-11-25  REE 45 g/kWh · correcto 60 g/kWh
   2026-11-26  REE 49 g/kWh · correcto 83 g/kWh
