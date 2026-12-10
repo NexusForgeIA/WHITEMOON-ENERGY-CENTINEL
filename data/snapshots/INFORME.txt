@@ -1,4 +1,4 @@
-68 instantáneas · de 2026-11-06T12:02:20Z a 2026-12-09T01:56:53Z
+69 instantáneas · de 2026-11-06T12:02:20Z a 2026-12-10T08:54:18Z
 
 CORRECCIONES (primera publicación → última; sin lecturas del día a medias):
   2026-11-02  co2_factor                    0.2 →          0.1  (-23.1 %)  visto por 1ª vez 2026-11-06T12:02:20Z
@@ -228,12 +228,12 @@ CORRECCIONES (primera publicación → última; sin lecturas del día a medias):
   2026-11-26  Solar térmica             3,546.3 →      3,704.1  (+4.4 %)  visto por 1ª vez 2026-11-27T00:40:58Z
   2026-11-26  co2_factor                    0.0 →          0.1  (+87.8 %)  visto por 1ª vez 2026-11-27T00:40:58Z
   2026-11-26  co2_t                    69,115.0 →     77,822.4  (+12.6 %)  visto por 1ª vez 2026-11-27T00:40:58Z
-  2026-11-30  co2_factor                    0.2 →          0.2  (+8.0 %)  visto por 1ª vez 2026-12-04T13:55:23Z
+  2026-11-30  co2_factor                    0.2 →          0.2  (-12.6 %)  visto por 1ª vez 2026-12-04T13:55:23Z
   2026-12-01  Carbón                    5,467.5 →      3,393.9  (-37.9 %)  visto por 1ª vez 2026-12-04T13:55:23Z
   2026-12-01  Generación total        786,262.3 →    784,188.7  (-0.3 %)  visto por 1ª vez 2026-12-04T13:55:23Z
-  2026-12-01  co2_factor                    0.1 →          0.2  (+67.9 %)  visto por 1ª vez 2026-12-04T13:55:23Z
+  2026-12-01  co2_factor                    0.1 →          0.2  (+74.5 %)  visto por 1ª vez 2026-12-04T13:55:23Z
   2026-12-02  Generación total        816,571.2 →    822,298.4  (+0.7 %)  visto por 1ª vez 2026-12-04T13:55:23Z
-  2026-12-02  co2_factor                    0.1 →          0.1  (-32.7 %)  visto por 1ª vez 2026-12-04T13:55:23Z
+  2026-12-02  co2_factor                    0.1 →          0.2  (+13.3 %)  visto por 1ª vez 2026-12-04T13:55:23Z
   2026-12-03  Biocombustibles          13,420.3 →     12,758.6  (-4.9 %)  visto por 1ª vez 2026-12-04T13:55:23Z
   2026-12-03  Ciclo combinado         289,390.4 →    322,337.3  (+11.4 %)  visto por 1ª vez 2026-12-04T13:55:23Z
   2026-12-03  Cogeneración             47,228.5 →     47,050.6  (-0.4 %)  visto por 1ª vez 2026-12-04T13:55:23Z
@@ -249,9 +249,7 @@ CORRECCIONES (primera publicación → última; sin lecturas del día a medias):
   2026-12-03  co2_factor                    0.2 →          0.1  (-8.1 %)  visto por 1ª vez 2026-12-04T13:55:23Z
 
 FACTOR DE CO2 (g/kWh publicado por REE vs emisiones ÷ generación):
-  2026-11-29  REE 177 g/kWh · correcto 125 g/kWh
-  2026-11-30  REE 189 g/kWh · correcto 153 g/kWh
-  2026-12-01  REE 178 g/kWh · correcto 156 g/kWh
-  2026-12-02  REE 101 g/kWh · correcto 155 g/kWh
+  2026-12-01  REE 185 g/kWh · correcto 156 g/kWh
+  2026-12-02  REE 170 g/kWh · correcto 155 g/kWh
   2026-12-03  REE 148 g/kWh · correcto 176 g/kWh
   2026-12-04  REE 159 g/kWh · correcto 175 g/kWh
