@@ -1,4 +1,4 @@
-73 instantáneas · de 2026-11-06T12:02:20Z a 2026-12-14T03:52:00Z
+74 instantáneas · de 2026-11-06T12:02:20Z a 2026-12-14T21:12:25Z
 
 CORRECCIONES (primera publicación → última; sin lecturas del día a medias):
   2026-11-02  co2_factor                    0.2 →          0.1  (-23.1 %)  visto por 1ª vez 2026-11-06T12:02:20Z
@@ -248,25 +248,124 @@ CORRECCIONES (primera publicación → última; sin lecturas del día a medias):
   2026-12-03  Solar térmica             5,540.7 →      4,619.7  (-16.6 %)  visto por 1ª vez 2026-12-04T13:55:23Z
   2026-12-03  Turbina de vapor          6,941.6 →      7,735.0  (+11.4 %)  visto por 1ª vez 2026-12-04T13:55:23Z
   2026-12-03  co2_factor                    0.2 →          0.2  (+8.1 %)  visto por 1ª vez 2026-12-04T13:55:23Z
-  2026-12-04  Biocombustibles          13,376.1 →     13,258.1  (-0.9 %)  visto por 1ª vez 2026-12-04T23:21:09Z
-  2026-12-04  Ciclo combinado         303,917.9 →    324,352.6  (+6.7 %)  visto por 1ª vez 2026-12-04T23:21:09Z
-  2026-12-04  Cogeneración             47,261.8 →     47,611.4  (+0.7 %)  visto por 1ª vez 2026-12-04T23:21:09Z
-  2026-12-04  Eólica                   42,169.2 →     39,804.0  (-5.6 %)  visto por 1ª vez 2026-12-04T23:21:09Z
-  2026-12-04  Generación total        797,943.5 →    817,533.4  (+2.5 %)  visto por 1ª vez 2026-12-04T23:21:09Z
-  2026-12-04  Hidráulica              128,986.2 →    128,523.2  (-0.4 %)  visto por 1ª vez 2026-12-04T23:21:09Z
-  2026-12-04  Residuos no renovables      3,080.3 →      2,977.6  (-3.3 %)  visto por 1ª vez 2026-12-04T23:21:09Z
-  2026-12-04  Residuos renovables       1,901.0 →      1,801.7  (-5.2 %)  visto por 1ª vez 2026-12-04T23:21:09Z
-  2026-12-04  Solar fotovoltaica       98,992.0 →     95,418.2  (-3.6 %)  visto por 1ª vez 2026-12-04T23:21:09Z
-  2026-12-04  Solar térmica             5,290.4 →      4,823.4  (-8.8 %)  visto por 1ª vez 2026-12-04T23:21:09Z
-  2026-12-04  co2_factor                    0.2 →          0.2  (+13.8 %)  visto por 1ª vez 2026-12-04T23:21:09Z
-  2026-12-04  co2_t                   139,837.8 →    147,705.3  (+5.6 %)  visto por 1ª vez 2026-12-04T23:21:09Z
-  2026-12-05  co2_factor                    0.1 →          0.2  (+33.1 %)  visto por 1ª vez 2026-12-12T01:39:54Z
-  2026-12-06  co2_factor                    0.2 →          0.1  (-11.1 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-04  Biocombustibles          13,376.1 →     13,234.2  (-1.1 %)  visto por 1ª vez 2026-12-04T23:21:09Z
+  2026-12-04  Ciclo combinado         303,917.9 →    328,453.2  (+8.1 %)  visto por 1ª vez 2026-12-04T23:21:09Z
+  2026-12-04  Cogeneración             47,261.8 →     48,182.8  (+1.9 %)  visto por 1ª vez 2026-12-04T23:21:09Z
+  2026-12-04  Eólica                   42,169.2 →     39,742.1  (-5.8 %)  visto por 1ª vez 2026-12-04T23:21:09Z
+  2026-12-04  Generación total        797,943.5 →    805,268.3  (+0.9 %)  visto por 1ª vez 2026-12-04T23:21:09Z
+  2026-12-04  Hidráulica              128,986.2 →    122,242.5  (-5.2 %)  visto por 1ª vez 2026-12-04T23:21:09Z
+  2026-12-04  Nuclear                 146,027.0 →    146,468.0  (+0.3 %)  visto por 1ª vez 2026-12-04T23:21:09Z
+  2026-12-04  Residuos no renovables      3,080.3 →      2,620.1  (-14.9 %)  visto por 1ª vez 2026-12-04T23:21:09Z
+  2026-12-04  Residuos renovables       1,901.0 →      1,629.9  (-14.3 %)  visto por 1ª vez 2026-12-04T23:21:09Z
+  2026-12-04  Solar fotovoltaica       98,992.0 →     85,838.2  (-13.3 %)  visto por 1ª vez 2026-12-04T23:21:09Z
+  2026-12-04  Solar térmica             5,290.4 →      3,885.5  (-26.6 %)  visto por 1ª vez 2026-12-04T23:21:09Z
+  2026-12-04  Turbina de vapor          6,941.6 →      7,004.0  (+0.9 %)  visto por 1ª vez 2026-12-04T23:21:09Z
+  2026-12-04  co2_factor                    0.2 →          0.2  (+16.4 %)  visto por 1ª vez 2026-12-04T23:21:09Z
+  2026-12-04  co2_t                   139,837.8 →    149,149.4  (+6.7 %)  visto por 1ª vez 2026-12-04T23:21:09Z
+  2026-12-04  Carbón                    5,994.6 →      5,967.2  (-0.5 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-05  Biocombustibles          13,311.4 →     13,409.0  (+0.7 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-05  Carbón                    6,000.0 →      6,020.2  (+0.3 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-05  Ciclo combinado         271,793.1 →    274,964.3  (+1.2 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-05  Cogeneración             45,513.9 →     46,391.4  (+1.9 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-05  Eólica                   64,728.8 →     63,765.4  (-1.5 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-05  Generación total        770,963.9 →    767,168.2  (-0.5 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-05  Hidráulica              104,407.0 →    104,005.8  (-0.4 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-05  Nuclear                 146,017.5 →    146,513.0  (+0.3 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-05  Residuos no renovables      3,184.2 →      2,922.5  (-8.2 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-05  Residuos renovables       2,136.1 →      2,020.1  (-5.4 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-05  Solar fotovoltaica      103,856.7 →     98,173.6  (-5.5 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-05  Solar térmica             3,894.4 →      2,793.1  (-28.3 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-05  Turbina de vapor          6,120.8 →      6,189.4  (+1.1 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-05  co2_factor                    0.1 →          0.2  (+34.7 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-05  co2_t                   127,253.6 →    128,442.7  (+0.9 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-06  Biocombustibles          13,402.6 →     13,520.5  (+0.9 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-06  Carbón                    5,976.8 →      6,024.6  (+0.8 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-06  Ciclo combinado         189,341.2 →    190,844.4  (+0.8 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-06  Cogeneración             42,599.7 →     43,686.0  (+2.5 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-06  Eólica                  100,838.9 →    102,242.6  (+1.4 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-06  Generación total        704,158.5 →    703,245.1  (-0.1 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-06  Hidráulica              107,613.3 →    106,608.1  (-0.9 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-06  Nuclear                 145,984.5 →    146,548.6  (+0.4 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-06  Residuos no renovables      3,453.5 →      3,326.8  (-3.7 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-06  Residuos renovables       2,305.6 →      2,207.3  (-4.3 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-06  Solar fotovoltaica       82,616.6 →     79,496.0  (-3.8 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-06  Solar térmica             4,115.0 →      2,766.2  (-32.8 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-06  Turbina de vapor          5,910.8 →      5,973.2  (+1.1 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-06  co2_factor                    0.2 →          0.1  (-10.5 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-06  co2_t                    95,610.9 →     96,331.6  (+0.8 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-07  Biocombustibles          12,540.2 →     12,462.0  (-0.6 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-07  Carbón                    5,890.1 →      6,022.6  (+2.2 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-07  Ciclo combinado         222,632.5 →    222,189.7  (-0.2 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-07  Cogeneración             42,581.6 →     43,427.2  (+2.0 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-07  Eólica                   72,022.2 →     74,032.5  (+2.8 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-07  Generación total        720,622.6 →    721,031.7  (+0.1 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-07  Hidráulica               88,983.6 →     89,975.2  (+1.1 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-07  Nuclear                 146,014.5 →    146,602.3  (+0.4 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-07  Residuos no renovables      3,502.6 →      3,357.1  (-4.2 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-07  Residuos renovables       2,325.1 →      2,244.4  (-3.5 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-07  Solar fotovoltaica      112,894.1 →    110,306.8  (-2.3 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-07  Solar térmica             5,325.4 →      4,433.8  (-16.7 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-07  Turbina de vapor          5,910.8 →      5,978.0  (+1.1 %)  visto por 1ª vez 2026-12-12T01:39:54Z
   2026-12-07  co2_factor                    0.2 →          0.1  (-7.4 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-07  co2_t                   107,972.1 →    107,868.4  (-0.1 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-08  Biocombustibles          11,565.8 →     11,509.5  (-0.5 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-08  Carbón                    6,000.0 →      6,022.3  (+0.4 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-08  Ciclo combinado         245,972.4 →    242,445.6  (-1.4 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-08  Cogeneración             43,824.5 →     44,439.9  (+1.4 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-08  Eólica                   91,977.7 →     93,744.1  (+1.9 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-08  Generación total        760,421.0 →    751,225.8  (-1.2 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-08  Hidráulica               68,587.3 →     66,099.7  (-3.6 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-08  Nuclear                 145,902.0 →    146,448.1  (+0.4 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-08  Residuos no renovables      3,550.1 →      3,373.6  (-5.0 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-08  Residuos renovables       2,371.7 →      2,208.0  (-6.9 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-08  Solar fotovoltaica      129,222.7 →    124,463.2  (-3.7 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-08  Solar térmica             5,536.1 →      4,491.8  (-18.9 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-08  Turbina de vapor          5,910.8 →      5,980.2  (+1.2 %)  visto por 1ª vez 2026-12-12T01:39:54Z
   2026-12-08  co2_factor                    0.1 →          0.2  (+5.5 %)  visto por 1ª vez 2026-12-12T01:39:54Z
-  2026-12-09  co2_factor                    0.1 →          0.1  (-3.7 %)  visto por 1ª vez 2026-12-12T01:39:54Z
-  2026-12-10  co2_factor                    0.1 →          0.1  (+34.7 %)  visto por 1ª vez 2026-12-12T01:39:54Z
-  2026-12-11  co2_factor                    0.2 →          0.1  (-33.1 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-08  co2_t                   117,052.7 →    115,718.4  (-1.1 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-09  Biocombustibles          11,274.0 →     10,876.7  (-3.5 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-09  Carbón                      175.0 →      6,025.0  (+3342.9 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-09  Ciclo combinado         225,882.4 →    223,826.6  (-0.9 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-09  Cogeneración             46,076.0 →     46,308.0  (+0.5 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-09  Eólica                  208,611.1 →    219,282.8  (+5.1 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-09  Generación total        862,092.4 →    861,577.7  (-0.1 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-09  Hidráulica               62,929.8 →     55,906.6  (-11.2 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-09  Nuclear                 145,975.5 →    146,591.2  (+0.4 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-09  Residuos no renovables      3,577.2 →      3,444.6  (-3.7 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-09  Residuos renovables       2,358.6 →      2,256.9  (-4.3 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-09  Solar fotovoltaica      143,099.0 →    135,129.4  (-5.6 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-09  Solar térmica             5,242.3 →      4,963.3  (-5.3 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-09  Turbina de vapor          6,891.6 →      6,966.4  (+1.1 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-09  co2_factor                    0.1 →          0.1  (-4.5 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-09  co2_t                   110,875.7 →    110,056.2  (-0.7 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-10  Biocombustibles          11,138.0 →     10,828.4  (-2.8 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-10  Ciclo combinado         237,095.0 →    235,858.7  (-0.5 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-10  Cogeneración             47,321.1 →     46,685.6  (-1.3 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-10  Eólica                  174,012.2 →    181,226.7  (+4.1 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-10  Generación total        847,871.0 →    850,850.3  (+0.4 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-10  Hidráulica               68,802.3 →     68,179.8  (-0.9 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-10  Nuclear                 145,990.8 →    146,600.7  (+0.4 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-10  Residuos no renovables      3,367.3 →      3,347.3  (-0.6 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-10  Residuos renovables       2,329.9 →      2,204.1  (-5.4 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-10  Solar fotovoltaica      144,907.7 →    137,367.0  (-5.2 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-10  Solar térmica             6,015.1 →      5,558.0  (-7.6 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-10  Turbina de vapor          6,891.6 →      6,972.7  (+1.2 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-10  co2_factor                    0.1 →          0.1  (+33.7 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-10  co2_t                   115,525.9 →    114,630.1  (-0.8 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-11  Biocombustibles          12,997.4 →     12,634.8  (-2.8 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-11  Ciclo combinado         171,045.8 →    182,378.6  (+6.6 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-11  Cogeneración             46,594.0 →     46,357.2  (-0.5 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-11  Eólica                  252,572.7 →    254,209.6  (+0.6 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-11  Generación total        840,698.6 →    858,793.2  (+2.2 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-11  Hidráulica               64,089.0 →     64,157.8  (+0.1 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-11  Residuos no renovables      3,444.4 →      3,435.6  (-0.3 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-11  Residuos renovables       2,318.8 →      2,310.4  (-0.4 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-11  Solar fotovoltaica      129,771.6 →    135,142.2  (+4.1 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-11  Solar térmica             4,998.6 →      5,125.7  (+2.5 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-11  co2_factor                    0.2 →          0.1  (-31.1 %)  visto por 1ª vez 2026-12-12T01:39:54Z
+  2026-12-11  co2_t                    85,282.1 →     89,388.2  (+4.8 %)  visto por 1ª vez 2026-12-12T01:39:54Z
 
 FACTOR DE CO2 (g/kWh publicado por REE vs emisiones ÷ generación):
-  coherente en todos los días
+  2026-12-12  REE 138 g/kWh · correcto 109 g/kWh
+  2026-12-13  REE 179 g/kWh · correcto 146 g/kWh
+  2026-12-14  REE 108 g/kWh · correcto 168 g/kWh
