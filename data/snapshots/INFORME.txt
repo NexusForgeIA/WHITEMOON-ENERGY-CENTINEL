@@ -1,4 +1,4 @@
-75 instantáneas · de 2026-11-06T12:02:20Z a 2026-12-15T19:40:06Z
+76 instantáneas · de 2026-11-06T12:02:20Z a 2026-12-16T09:14:29Z
 
 CORRECCIONES (primera publicación → última; sin lecturas del día a medias):
   2026-11-02  co2_factor                    0.2 →          0.1  (-23.1 %)  visto por 1ª vez 2026-11-06T12:02:20Z
@@ -367,9 +367,11 @@ CORRECCIONES (primera publicación → última; sin lecturas del día a medias):
   2026-12-13  Carbón                    5,940.8 →      5,967.5  (+0.4 %)  visto por 1ª vez 2026-12-14T21:12:25Z
   2026-12-13  Generación total        725,735.3 →    725,762.0  (+0.0 %)  visto por 1ª vez 2026-12-14T21:12:25Z
   2026-12-13  co2_factor                    0.2 →          0.2  (+2.2 %)  visto por 1ª vez 2026-12-14T21:12:25Z
+  2026-12-14  co2_factor                    0.2 →          0.2  (+3.5 %)  visto por 1ª vez 2026-12-15T19:40:06Z
 
 FACTOR DE CO2 (g/kWh publicado por REE vs emisiones ÷ generación):
   2026-12-12  REE 138 g/kWh · correcto 109 g/kWh
   2026-12-13  REE 183 g/kWh · correcto 146 g/kWh
-  2026-12-14  REE 173 g/kWh · correcto 161 g/kWh
-  2026-12-15  REE 117 g/kWh · correcto 199 g/kWh
+  2026-12-14  REE 179 g/kWh · correcto 161 g/kWh
+  2026-12-15  REE 158 g/kWh · correcto 178 g/kWh
+  2026-12-16  REE 255 g/kWh · correcto 396 g/kWh
