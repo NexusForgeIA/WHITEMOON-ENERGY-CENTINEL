@@ -1,6 +1,20 @@
 {
  "entries": [
   {
+   "id": "R-SYS-Península-2026-12-24",
+   "rule": "R-SYS",
+   "zone": "Península",
+   "date": "2026-12-24",
+   "sev": "alta",
+   "first_seen": "2026-12-28T19:14Z",
+   "first_dev": -15.4,
+   "first_mwh": 633151,
+   "dev": -15.4,
+   "mwh": 633151,
+   "status": "se_mantiene",
+   "checked": "2026-12-28T19:14Z"
+  },
+  {
    "id": "R-SYS-Canarias-2026-11-22",
    "rule": "R-SYS",
    "zone": "Canarias",
@@ -114,11 +128,11 @@
   }
  ],
  "stats": {
-  "total": 8,
+  "total": 9,
   "pendientes": 0,
-  "se_mantiene": 1,
+  "se_mantiene": 2,
   "corregidas": 7,
-  "pct_corregidas": 88
+  "pct_corregidas": 78
  },
- "updated": "2026-11-27T14:00Z"
+ "updated": "2026-12-28T19:14Z"
 }
