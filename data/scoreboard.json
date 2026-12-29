@@ -12,7 +12,7 @@
    "dev": -15.4,
    "mwh": 633151,
    "status": "se_mantiene",
-   "checked": "2026-12-29T12:49Z"
+   "checked": "2026-12-29T22:16Z"
   },
   {
    "id": "R-SYS-Canarias-2026-11-22",
@@ -134,5 +134,5 @@
   "corregidas": 7,
   "pct_corregidas": 78
  },
- "updated": "2026-12-29T12:49Z"
+ "updated": "2026-12-29T22:16Z"
 }
