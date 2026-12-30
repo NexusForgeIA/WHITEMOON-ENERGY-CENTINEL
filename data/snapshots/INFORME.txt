@@ -1,4 +1,4 @@
-103 instantáneas · de 2026-11-06T12:02:20Z a 2026-12-30T16:17:56Z
+104 instantáneas · de 2026-11-06T12:02:20Z a 2026-12-30T22:14:00Z
 
 CORRECCIONES (primera publicación → última; sin lecturas del día a medias):
   2026-11-02  co2_factor                    0.2 →          0.1  (-23.1 %)  visto por 1ª vez 2026-11-06T12:02:20Z
@@ -499,4 +499,4 @@ FACTOR DE CO2 (g/kWh publicado por REE vs emisiones ÷ generación):
   2026-12-27  REE 70 g/kWh · correcto 54 g/kWh
   2026-12-28  REE 62 g/kWh · correcto 54 g/kWh
   2026-12-29  REE 52 g/kWh · correcto 89 g/kWh
-  2026-12-30  REE 80 g/kWh · correcto 127 g/kWh
+  2026-12-30  REE 58 g/kWh · correcto 93 g/kWh

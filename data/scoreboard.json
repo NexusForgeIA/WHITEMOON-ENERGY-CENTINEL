@@ -12,7 +12,7 @@
    "dev": -10.0,
    "mwh": 585024,
    "status": "se_mantiene",
-   "checked": "2026-12-30T16:18Z"
+   "checked": "2026-12-30T22:14Z"
   },
   {
    "id": "R-SYS-Península-2026-12-24",
@@ -148,5 +148,5 @@
   "corregidas": 7,
   "pct_corregidas": 70
  },
- "updated": "2026-12-30T16:18Z"
+ "updated": "2026-12-30T22:14Z"
 }
