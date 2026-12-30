@@ -1,6 +1,20 @@
 {
  "entries": [
   {
+   "id": "R-SYS-Península-2026-12-26",
+   "rule": "R-SYS",
+   "zone": "Península",
+   "date": "2026-12-26",
+   "sev": "alta",
+   "first_seen": "2026-12-30T16:18Z",
+   "first_dev": -10.0,
+   "first_mwh": 585024,
+   "dev": -10.0,
+   "mwh": 585024,
+   "status": "se_mantiene",
+   "checked": "2026-12-30T16:18Z"
+  },
+  {
    "id": "R-SYS-Península-2026-12-24",
    "rule": "R-SYS",
    "zone": "Península",
@@ -128,11 +142,11 @@
   }
  ],
  "stats": {
-  "total": 9,
+  "total": 10,
   "pendientes": 0,
-  "se_mantiene": 2,
+  "se_mantiene": 3,
   "corregidas": 7,
-  "pct_corregidas": 78
+  "pct_corregidas": 70
  },
- "updated": "2026-12-29T22:16Z"
+ "updated": "2026-12-30T16:18Z"
 }
