@@ -1,4 +1,4 @@
-106 instantáneas · de 2026-11-06T12:02:20Z a 2027-01-01T01:28:11Z
+107 instantáneas · de 2026-11-06T12:02:20Z a 2027-01-02T06:47:27Z
 
 CORRECCIONES (primera publicación → última; sin lecturas del día a medias):
   2026-11-02  co2_factor                    0.2 →          0.1  (-23.1 %)  visto por 1ª vez 2026-11-06T12:02:20Z
@@ -453,9 +453,9 @@ CORRECCIONES (primera publicación → última; sin lecturas del día a medias):
   2026-12-23  Residuos renovables       1,675.0 →      1,675.3  (+0.0 %)  visto por 1ª vez 2026-12-24T00:30:29Z
   2026-12-23  Solar fotovoltaica      126,980.4 →    127,316.5  (+0.3 %)  visto por 1ª vez 2026-12-24T00:30:29Z
   2026-12-23  Solar térmica             5,718.4 →      5,884.3  (+2.9 %)  visto por 1ª vez 2026-12-24T00:30:29Z
-  2026-12-23  co2_factor                    0.1 →          0.1  (+23.4 %)  visto por 1ª vez 2026-12-24T00:30:29Z
+  2026-12-23  co2_factor                    0.1 →          0.1  (+25.0 %)  visto por 1ª vez 2026-12-24T00:30:29Z
   2026-12-23  co2_t                    50,387.3 →     56,660.0  (+12.4 %)  visto por 1ª vez 2026-12-24T00:30:29Z
-  2026-12-24  co2_factor                    0.1 →          0.1  (+11.5 %)  visto por 1ª vez 2026-12-28T19:14:43Z
+  2026-12-24  co2_factor                    0.1 →          0.1  (+25.6 %)  visto por 1ª vez 2026-12-28T19:14:43Z
   2026-12-25  co2_factor                    0.1 →          0.1  (+21.8 %)  visto por 1ª vez 2026-12-28T19:14:43Z
   2026-12-26  co2_factor                    0.1 →          0.1  (+9.6 %)  visto por 1ª vez 2026-12-28T19:14:43Z
   2026-12-27  Cogeneración             23,746.9 →     23,747.2  (+0.0 %)  visto por 1ª vez 2026-12-28T19:14:43Z
@@ -489,9 +489,8 @@ CORRECCIONES (primera publicación → última; sin lecturas del día a medias):
   2026-12-29  co2_t                    58,449.8 →     62,370.2  (+6.7 %)  visto por 1ª vez 2026-12-30T06:51:23Z
 
 FACTOR DE CO2 (g/kWh publicado por REE vs emisiones ÷ generación):
-  2026-12-22  REE 72 g/kWh · correcto 63 g/kWh
-  2026-12-23  REE 79 g/kWh · correcto 73 g/kWh
-  2026-12-24  REE 87 g/kWh · correcto 78 g/kWh
+  2026-12-23  REE 80 g/kWh · correcto 73 g/kWh
+  2026-12-24  REE 98 g/kWh · correcto 78 g/kWh
   2026-12-25  REE 95 g/kWh · correcto 78 g/kWh
   2026-12-26  REE 80 g/kWh · correcto 73 g/kWh
   2026-12-27  REE 70 g/kWh · correcto 54 g/kWh
